@@ -1,0 +1,17 @@
+[workspace]
+members = ["encoder"]
+resolver = "2"
+
+[package]
+edition = "2024"
+name = "bad-apple-app"
+version = "0.1.0"
+license = "GPL-3.0"
+description = "Bad Apple!! video player app for the hackxpansion console"
+repository = "https://github.com/KOEGlike/hackxpansion-bad-apple"
+readme = "README.md"
+# Keep the host-only encoder out of the published crate.
+exclude = ["encoder/", "Cargo.lock"]
+
+[dependencies]
+xpanse-api = "0.2"

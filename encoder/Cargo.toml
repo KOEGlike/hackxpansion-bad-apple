@@ -1,0 +1,9 @@
+[package]
+edition = "2024"
+name = "bad-apple-encoder"
+version = "0.1.0"
+license = "GPL-3.0"
+description = "Host tool that encodes Bad Apple!! frames for bad-apple-app"
+publish = false
+
+[dependencies]
