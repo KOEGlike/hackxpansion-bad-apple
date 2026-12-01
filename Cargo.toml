@@ -13,5 +13,9 @@ readme = "README.md"
 # Keep the host-only encoder out of the published crate.
 exclude = ["encoder/", "Cargo.lock"]
 
+[package.metadata.docs.rs]
+default-target = "thumbv8m.main-none-eabihf"
+targets = []
+
 [dependencies]
 xpanse-api = "0.2"
